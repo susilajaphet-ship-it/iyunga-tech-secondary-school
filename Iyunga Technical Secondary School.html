@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)file:///C:/Users/susila/index.html#admissions -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iyunga Technical Secondary School</title>
+    <meta name="description" content="Iyunga Technical Secondary School official website for academics, admissions, laboratory access, library services, and online applications.">
+    <style>
+      :root {
+        --primary: #0d3b66;
+        --primary-dark: #062744;
+        --accent: #f4b942;
+        --accent-2: #d55f2a;
+        --success: #308a66;
+        --text: #1f2937;
+        --muted: #5b6473;
+        --bg: #f4f7fb;
+        --white: #ffffff;
+        --card: rgba(255, 255, 255, 0.82);
+        --shadow: 0 18px 40px rgba(13, 59, 102, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: min(1150px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .section {
+        padding: 90px 0;
+      }
+
+      .section-title {
+        font-size: clamp(2rem, 3vw, 2.8rem);
+        color: var(--primary);
+        margin-bottom: 18px;
+        font-weight: 800;
+      }
+
+      .section-subtitle {
+        max-width: 700px;
+        color: var(--muted);
+        margin-bottom: 35px;
+      }
+
+      .topbar {
+        background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+        color: var(--white);
+        font-size: 0.92rem;
+      }
+
+      .topbar-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        min-height: 42px;
+      }
+
+      .topbar-links {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+      }
+
+      .topbar a {
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .header {
+        position: sticky;
+        top: 0;
+        z-index: 999;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(13, 59, 102, 0.08);
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 80px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-weight: 800;
+        color: var(--primary);
+      }
+
+      .brand-mark {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--primary), #1d5d8c);
+        position: relative;
+        box-shadow: 0 12px 30px rgba(13, 59, 102, 0.2);
+      }
+
+      .brand-mark::before,
+      .brand-mark::after {
+        content: "";
+        position: absolute;
+        inset: 8px;
+        border: 2px solid rgba(255, 255, 255, 0.8);
+        border-radius: 50%;
+      }
+
+      .brand-mark::after {
+        inset: 18px 15px 15px 15px;
+        border-width: 2px 0 0 0;
+        border-radius: 0;
+      }
+
+      .brand-text {
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
+
+      .brand-text strong {
+        font-size: 1.1rem;
+      }
+
+      .brand-text span {
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 26px;
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      .nav-links a {
+        position: relative;
+        transition: color 0.2s ease;
+      }
+
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -7px;
+        width: 100%;
+        height: 2px;
+        background: var(--accent);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.25s ease;
+      }
+
+      .nav-links a:hover::after,
+      .nav-links a:hover {
+        color: var(--primary);
+      }
+
+      .nav-links a:hover::after {
+        transform: scaleX(1);
+      }
+
+      .nav-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        color: var(--white) !important;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-weight: 700;
+        box-shadow: 0 12px 24px rgba(213, 95, 42, 0.22);
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        background:
+          linear-gradient(120deg, rgba(7, 29, 52, 0.82), rgba(13, 59, 102, 0.72)),
+          url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="%230d3b66"/><stop offset="1" stop-color="%231f6ca5"/></linearGradient></defs><rect width="1200" height="800" fill="url(%23g)"/><g opacity="0.12"><circle cx="950" cy="170" r="180" fill="%23ffffff"/><circle cx="250" cy="610" r="220" fill="%23ffffff"/><circle cx="610" cy="330" r="250" fill="%23ffffff"/></g><g transform="translate(440 180)" fill="none" stroke="%23ffffff" stroke-width="6" opacity="0.28"><circle cx="160" cy="160" r="160"/><circle cx="160" cy="160" r="120"/><path d="M160 40v240M40 160h240M82 82l156 156M238 82L82 238"/><path d="M160 0v20M320 160h20M160 320v20M0 160h20"/></g><text x="600" y="610" text-anchor="middle" font-size="110" font-family="Arial" fill="%23ffffff" font-weight="700" opacity="0.2">IYUNGA</text></svg>') center/cover no-repeat;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 15% 22%, rgba(244, 185, 66, 0.25), transparent 18%),
+          radial-gradient(circle at 84% 18%, rgba(255,255,255,0.12), transparent 16%);
+      }
+
+      .hero-inner {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 1.3fr 0.7fr;
+        gap: 32px;
+        align-items: center;
+        padding: 90px 0 100px;
+      }
+
+      .hero-copy {
+        color: var(--white);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.08);
+        padding: 8px 14px;
+        border-radius: 999px;
+        font-size: 0.8rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 22px;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.5rem, 5vw, 5rem);
+        line-height: 1.08;
+        margin-bottom: 16px;
+      }
+
+      .hero p {
+        max-width: 630px;
+        font-size: 1.08rem;
+        color: rgba(255, 255, 255, 0.82);
+        margin-bottom: 28px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        align-items: center;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        border-radius: 999px;
+        padding: 15px 24px;
+        font-size: 1rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, var(--accent), var(--accent-2));
+        color: var(--white);
+        box-shadow: 0 16px 30px rgba(213, 95, 42, 0.25);
+      }
+
+      .btn-secondary {
+        background: rgba(255,255,255,0.12);
+        color: var(--white);
+        border: 1px solid rgba(255,255,255,0.28);
+      }
+
+      .hero-stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(140px, 1fr));
+        gap: 18px;
+        max-width: 420px;
+      }
+
+      .stat {
+        background: rgba(255, 255, 255, 0.1);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(8px);
+        border-radius: 18px;
+        padding: 18px;
+        text-align: center;
+      }
+
+      .stat strong {
+        display: block;
+        font-size: 2rem;
+        font-weight: 800;
+      }
+
+      .stat span {
+        color: rgba(255,255,255,0.8);
+      }
+
+      .feature-card {
+        background: var(--card);
+        border: 1px solid rgba(13, 59, 102, 0.08);
+        border-radius: 26px;
+        box-shadow: var(--shadow);
+        padding: 28px 20px;
+      }
+
+      .feature-card .icon {
+        width: 54px;
+        height: 54px;
+        display: grid;
+        place-items: center;
+        border-radius: 16px;
+        color: var(--white);
+        font-size: 1.5rem;
+        background: linear-gradient(135deg, var(--primary), #1e76b4);
+        margin-bottom: 16px;
+      }
+
+      .feature-card h3 {
+        margin-bottom: 8px;
+        color: var(--primary);
+        font-size: 1.3rem;
+      }
+
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 34px;
+        align-items: center;
+      }
+
+      .about-card {
+        background: linear-gradient(135deg, #eaf3ff, #fff7ec);
+        border: 1px solid rgba(13, 59, 102, 0.08);
+        border-radius: 28px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+
+      .about-visual {
+        position: relative;
+        min-height: 420px;
+        background: linear-gradient(135deg, rgba(13,59,102,0.9), rgba(28, 113, 184, 0.68)),
+          url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><rect width="800" height="600" fill="%230d3b66"/><circle cx="400" cy="200" r="150" fill="none" stroke="%23ffffff" stroke-width="7" opacity="0.25"/><circle cx="400" cy="200" r="100" fill="none" stroke="%23ffffff" stroke-width="5" opacity="0.2"/><path d="M400 70v260M255 200h290M310 128l180 144M490 128L310 272" stroke="%23ffffff" stroke-width="7" opacity="0.25" fill="none"/><rect x="180" y="310" width="440" height="170" rx="16" fill="%23ffffff" opacity="0.08"/><text x="400" y="440" text-anchor="middle" font-size="62" font-family="Arial" fill="%23ffffff" font-weight="700" opacity="0.7">IYUNGA</text></svg>') center/cover no-repeat;
+      }
+
+      .about-badge {
+        position: absolute;
+        left: 24px;
+        bottom: 24px;
+        background: rgba(255,255,255,0.12);
+        border: 1px solid rgba(255,255,255,0.2);
+        color: var(--white);
+        backdrop-filter: blur(8px);
+        padding: 14px 18px;
+        border-radius: 16px;
+      }
+
+      .about-copy p {
+        color: var(--muted);
+        margin-bottom: 16px;
+      }
+
+      .list {
+        list-style: none;
+        margin-top: 20px;
+        display: grid;
+        gap: 12px;
+      }
+
+      .list li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      .tick {
+        width: 26px;
+        height: 26px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--success), #54bf9a);
+        color: var(--white);
+        display: grid;
+        place-items: center;
+        font-size: 0.9rem;
+        flex-shrink: 0;
+      }
+
+      .academic-cards {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .program-card {
+        background: var(--white);
+        border-radius: 22px;
+        border: 1px solid rgba(13, 59, 102, 0.08);
+        box-shadow: 0 12px 30px rgba(13, 59, 102, 0.05);
+        padding: 24px 18px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .program-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 34px rgba(13, 59, 102, 0.12);
+      }
+
+      .program-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, rgba(13,59,102,0.12), rgba(31,157,107,0.18));
+        display: grid;
+        place-items: center;
+        font-size: 1.4rem;
+        margin-bottom: 16px;
+      }
+
+      .program-card h3 {
+        margin-bottom: 8px;
+        color: var(--primary);
+      }
+
+      .program-card p {
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
+
+      .facility-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .facility {
+        background: var(--white);
+        border-radius: 24px;
+        overflow: hidden;
+        border: 1px solid rgba(13,59,102,0.08);
+        box-shadow: 0 14px 28px rgba(13,59,102,0.06);
+      }
+
+      .facility-image {
+        min-height: 210px;
+        padding: 16px;
+        display: flex;
+        align-items: end;
+        background-size: cover;
+        background-position: center;
+      }
+
+      .facility-badge {
+        display: inline-block;
+        background: rgba(255,255,255,0.16);
+        border: 1px solid rgba(255,255,255,0.2);
+        backdrop-filter: blur(8px);
+        color: var(--white);
+        border-radius: 999px;
+        padding: 7px 12px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+
+      .facility-content {
+        padding: 22px 20px 26px;
+      }
+
+      .facility-content h3 {
+        color: var(--primary);
+        margin-bottom: 10px;
+      }
+
+      .facility-content p {
+        color: var(--muted);
+      }
+
+      .forms-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .form-panel {
+        background: var(--white);
+        border: 1px solid rgba(13,59,102,0.06);
+        border-radius: 26px;
+        box-shadow: var(--shadow);
+        padding: 28px 24px;
+      }
+
+      .form-panel h3 {
+        color: var(--primary);
+        margin-bottom: 18px;
+        font-size: 1.7rem;
+      }
+
+      form {
+        display: grid;
+        gap: 16px;
+      }
+
+      .input-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      label {
+        display: block;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 8px;
+        font-size: 0.92rem;
+      }
+
+      input,
+      select,
+      textarea,
+      button {
+        font: inherit;
+      }
+
+      input, select, textarea {
+        width: 100%;
+        border: 1px solid rgba(13,59,102,0.14);
+        background: #f7f9fc;
+        padding: 13px 14px;
+        border-radius: 12px;
+        color: var(--text);
+        outline: none;
+        transition: border 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      input:focus, select:focus, textarea:focus {
+        border-color: rgba(13,59,102,0.38);
+        box-shadow: 0 0 0 4px rgba(13,59,102,0.08);
+      }
+
+      textarea {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .notice {
+        padding: 12px 14px;
+        border-radius: 12px;
+        font-size: 0.95rem;
+        font-weight: 700;
+        display: none;
+      }
+
+      .notice.success {
+        display: block;
+        background: rgba(31, 157, 107, 0.12);
+        color: #0e7a56;
+        border: 1px solid rgba(31, 157, 107, 0.2);
+      }
+
+      .notice.error {
+        display: block;
+        background: rgba(197, 40, 40, 0.08);
+        color: #9a1d1d;
+        border: 1px solid rgba(197, 40, 40, 0.18);
+      }
+
+      .contact-box {
+        background: linear-gradient(135deg, var(--primary), #1d6eab);
+        color: var(--white);
+        border-radius: 28px;
+        padding: 30px;
+        box-shadow: var(--shadow);
+      }
+
+      .contact-box h3 {
+        margin-bottom: 16px;
+        font-size: 2rem;
+      }
+
+      .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+        margin-top: 20px;
+      }
+
+      .contact-item {
+        background: rgba(255,255,255,0.08);
+        border: 1px solid rgba(255,255,255,0.14);
+        border-radius: 18px;
+        padding: 18px;
+      }
+
+      .contact-item strong {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 1.1rem;
+      }
+
+      footer {
+        background: var(--primary-dark);
+        color: rgba(255,255,255,0.82);
+        padding: 24px 0;
+      }
+
+      .footer-inner {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+
+      @media (max-width: 980px) {
+        .hero-inner,
+        .about-grid,
+        .forms-grid,
+        .grid-3,
+        .academic-cards,
+        .facility-grid,
+        .contact-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .hero-inner {
+          grid-template-columns: 1fr;
+        }
+
+        .nav {
+          flex-wrap: wrap;
+          padding: 14px 0;
+        }
+
+        .nav-links {
+          width: 100%;
+          justify-content: center;
+          flex-wrap: wrap;
+          padding-top: 8px;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .topbar-inner,
+        .footer-inner,
+        .input-grid,
+        .grid-3,
+        .academic-cards,
+        .facility-grid,
+        .forms-grid,
+        .about-grid,
+        .contact-grid {
+          grid-template-columns: 1fr;
+          display: grid;
+        }
+
+        .topbar-inner {
+          justify-content: center;
+          text-align: center;
+          padding: 10px 0;
+        }
+
+        .hero-inner {
+          padding: 70px 0 80px;
+        }
+
+        .nav-links {
+          gap: 14px;
+          font-size: 0.92rem;
+        }
+
+        .hero-stats {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div>Welcome to Iyunga Technical Secondary School</div>
+        <div class="topbar-links">
+          <a href="file:///C:/Users/susila/index.html#about">About</a>
+          <a href="file:///C:/Users/susila/index.html#academics">Academics</a>
+          <a href="file:///C:/Users/susila/index.html#lab">Laboratory</a>
+          <a href="file:///C:/Users/susila/index.html#library">Library</a>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container nav">
+        <a href="file:///C:/Users/susila/index.html#home" class="brand" aria-label="Iyunga Technical Secondary School home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <strong>IYUNGA</strong>
+            <span>Technical Secondary School</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="file:///C:/Users/susila/index.html#home">Home</a>
+          <a href="file:///C:/Users/susila/index.html#about">About Us</a>
+          <a href="file:///C:/Users/susila/index.html#academics">Academics</a>
+          <a href="file:///C:/Users/susila/index.html#facilities">Facilities</a>
+          <a href="file:///C:/Users/susila/index.html#admissions">Admissions</a>
+          <a href="file:///C:/Users/susila/index.html#contact">Contact</a>
+          <a href="file:///C:/Users/susila/index.html#admissions" class="nav-cta">Apply Now</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow">Excellence in technical education</div>
+            <h1>Build Skills. Shape Future. Lead with Confidence.</h1>
+            <p>
+              Iyunga Technical Secondary School empowers students with practical knowledge,
+              strong academic foundations, and a nurturing environment for innovation, discipline,
+              and lifelong success.
+            </p>
+            <div class="hero-actions">
+              <a href="file:///C:/Users/susila/index.html#admissions" class="btn btn-primary">Join Our School</a>
+              <a href="file:///C:/Users/susila/index.html#about" class="btn btn-secondary">Learn More</a>
+            </div>
+          </div>
+
+          <div class="hero-stats" aria-label="School stats">
+            <div class="stat">
+              <strong>1,200+</strong>
+              <span>Students</span>
+            </div>
+            <div class="stat">
+              <strong>18</strong>
+              <span>Academic Programs</span>
+            </div>
+            <div class="stat">
+              <strong>12</strong>
+              <span>Modern Labs</span>
+            </div>
+            <div class="stat">
+              <strong>92%</strong>
+              <span>Progress Rate</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-card">
+              <div class="about-visual">
+                <div class="about-badge">Since 2004 • Learning with purpose</div>
+              </div>
+            </div>
+
+            <div class="about-copy">
+              <p class="eyebrow" style="margin-bottom:16px; color: var(--primary); background: rgba(13,59,102,0.05); border-color: rgba(13,59,102,0.12);">About Us</p>
+              <h2 class="section-title" style="margin-bottom: 16px;">A school built on knowledge, discipline, and innovation.</h2>
+              <p>
+                Iyunga Technical Secondary School is dedicated to producing well-rounded learners who are
+                prepared for higher education, technical careers, business, and industry. Our academic
+                program balances theory, practical work, and life skills to help students grow into
+                responsible citizens.
+              </p>
+              <p>
+                We believe that every learner deserves a safe, supportive, and inspiring environment where
+                curiosity is encouraged and excellence is celebrated.
+              </p>
+
+              <ul class="list">
+                <li><span class="tick">✓</span> Experienced and dedicated teaching staff</li>
+                <li><span class="tick">✓</span> Strong technical and academic learning culture</li>
+                <li><span class="tick">✓</span> Focus on leadership, integrity, and creativity</li>
+                <li><span class="tick">✓</span> Community-centered and student-first approach</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="academics" style="background: rgba(15, 59, 102, 0.02);">
+        <div class="container">
+          <p class="eyebrow" style="color: var(--primary); background: rgba(13,59,102,0.05); border-color: rgba(13,59,102,0.12);">Academics</p>
+          <h2 class="section-title">Academic excellence with practical skills</h2>
+          <p class="section-subtitle">
+            Our students are guided through a dynamic curriculum that combines classroom learning with
+            technical training, preparing them for both examinations and real-world work environments.
+          </p>
+
+          <div class="academic-cards">
+            <article class="program-card">
+              <div class="program-icon">💻</div>
+              <h3>Computer Studies</h3>
+              <p>ICT literacy, programming basics, digital productivity, and technology-driven problem solving.</p>
+            </article>
+
+            <article class="program-card">
+              <div class="program-icon">⚡</div>
+              <h3>Electrical &amp; Electronics</h3>
+              <p>Practical training in circuits, appliances, electrical safety, and troubleshooting systems.</p>
+            </article>
+
+            <article class="program-card">
+              <div class="program-icon">🪵</div>
+              <h3>Carpentry &amp; Joinery</h3>
+              <p>Hands-on craftsmanship with design thinking, woodworking, finishing, and workshop safety.</p>
+            </article>
+
+            <article class="program-card">
+              <div class="program-icon">🌾</div>
+              <h3>Agriculture</h3>
+              <p>Modern farming techniques, crop production, agribusiness, and environmental sustainability.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="facilities">
+        <div class="container">
+          <p class="eyebrow" style="color: var(--primary); background: rgba(13,59,102,0.05); border-color: rgba(13,59,102,0.12);">Facilities</p>
+          <h2 class="section-title">Modern facilities for effective learning</h2>
+          <p class="section-subtitle">
+            We provide safe, functional, and inspiring spaces where students can learn, explore, create,
+            and grow academically and practically.
+          </p>
+
+          <div class="facility-grid">
+            <article class="facility">
+              <div class="facility-image" style="background-image: linear-gradient(135deg, rgba(13,59,102,0.4), rgba(13,59,102,0.7)), url(&#39;https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=900&amp;q=80&#39;);">
+                <span class="facility-badge">Laboratory</span>
+              </div>
+              <div class="facility-content">
+                <h3>Science &amp; Technical Laboratory</h3>
+                <p>Well-equipped practical spaces for experiments, demonstrations, technical learning, and observation.</p>
+              </div>
+            </article>
+
+            <article class="facility">
+              <div class="facility-image" style="background-image: linear-gradient(135deg, rgba(13,59,102,0.35), rgba(13,59,102,0.75)), url(&#39;https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&amp;fit=crop&amp;w=900&amp;q=80&#39;);">
+                <span class="facility-badge">Library</span>
+              </div>
+              <div class="facility-content">
+                <h3>Resource Library</h3>
+                <p>A quiet, resource-rich library with books, references, and digital materials for research and study.</p>
+              </div>
+            </article>
+
+            <article class="facility">
+              <div class="facility-image" style="background-image: linear-gradient(135deg, rgba(13,59,102,0.42), rgba(13,59,102,0.72)), url(&#39;https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80&#39;);">
+                <span class="facility-badge">ICT</span>
+              </div>
+              <div class="facility-content">
+                <h3>Computer Center</h3>
+                <p>Access to digital learning tools, research platforms, and practical IT training for modern education.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="admissions" style="background: rgba(13,59,102,0.02);">
+        <div class="container">
+          <p class="eyebrow" style="color: var(--primary); background: rgba(13,59,102,0.05); border-color: rgba(13,59,102,0.12);">Admissions &amp; Access</p>
+          <h2 class="section-title">Register for laboratory access, library use, and school enrollment</h2>
+          <p class="section-subtitle">
+            Submit your information to request access to our laboratory, library, or to complete an online
+            application for joining Iyunga Technical Secondary School.
+          </p>
+
+          <div class="form-panel" id="join" style="margin-bottom: 24px;">
+            <h3>Step 1: Online Application / Join Instructions</h3>
+            <form id="joinForm">
+              <div class="input-grid">
+                <div>
+                  <label for="joinName">Applicant Name</label>
+                  <input id="joinName" name="joinName" type="text" placeholder="Applicant full name" required="">
+                </div>
+                <div>
+                  <label for="joinPhone">Phone Number</label>
+                  <input id="joinPhone" name="joinPhone" type="tel" placeholder="e.g. +255 712 345 678" required="">
+                </div>
+              </div>
+
+              <div class="input-grid">
+                <div>
+                  <label for="joinProgram">Preferred Program</label>
+                  <select id="joinProgram" name="joinProgram" required="">
+                    <option value="">Select program</option>
+                    <option>Computer Studies</option>
+                    <option>Electrical &amp; Electronics</option>
+                    <option>Carpentry &amp; Joinery</option>
+                    <option>Agriculture</option>
+                    <option>Business Studies</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="joinEmail">Email Address</label>
+                  <input id="joinEmail" name="joinEmail" type="email" placeholder="you@example.com" required="">
+                </div>
+              </div>
+
+              <div>
+                <label for="joinMessage">Why do you want to join Iyunga Technical Secondary School?</label>
+                <textarea id="joinMessage" name="joinMessage" placeholder="Share your academic goals and reasons for applying" required=""></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Submit Application</button>
+              <div class="notice" id="joinNotice"></div>
+            </form>
+          </div>
+
+          <div class="forms-grid">
+            <div class="form-panel">
+              <h3>Step 2: Library Card &amp; Student Access</h3>
+              <form id="libraryForm">
+                <div class="input-grid">
+                  <div>
+                    <label for="libName">Student Name</label>
+                    <input id="libName" name="libName" type="text" placeholder="Student name" required="">
+                  </div>
+                  <div>
+                    <label for="libId">Student ID</label>
+                    <input id="libId" name="libId" type="text" placeholder="ID number" required="">
+                  </div>
+                </div>
+
+                <div class="input-grid">
+                  <div>
+                    <label for="libCategory">Access Type</label>
+                    <select id="libCategory" name="libCategory" required="">
+                      <option value="">Select</option>
+                      <option>Library Reading</option>
+                      <option>Research Use</option>
+                      <option>Reference Book Loan</option>
+                      <option>Digital Resource Access</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="libDate">Preferred Date</label>
+                    <input id="libDate" name="libDate" type="date" required="">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="libReason">Reason for Visit</label>
+                  <textarea id="libReason" name="libReason" placeholder="Tell us how you plan to use the library" required=""></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Request Library Access</button>
+                <div class="notice" id="libraryNotice"></div>
+              </form>
+            </div>
+
+            <div class="form-panel">
+              <h3>Step 3: Laboratory Entry Registration</h3>
+              <form id="labForm">
+                <div class="input-grid">
+                  <div>
+                    <label for="labName">Full Name</label>
+                    <input id="labName" name="labName" type="text" placeholder="Your full name" required="">
+                  </div>
+                  <div>
+                    <label for="labClass">Class/Level</label>
+                    <input id="labClass" name="labClass" type="text" placeholder="e.g. Form 2" required="">
+                  </div>
+                </div>
+
+                <div class="input-grid">
+                  <div>
+                    <label for="labCourse">Course/Program</label>
+                    <select id="labCourse" name="labCourse" required="">
+                      <option value="">Select program</option>
+                      <option>Computer Studies</option>
+                      <option>Electrical &amp; Electronics</option>
+                      <option>Carpentry &amp; Joinery</option>
+                      <option>Agriculture</option>
+                      <option>General Science</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="labDate">Date</label>
+                    <input id="labDate" name="labDate" type="date" required="">
+                  </div>
+                </div>
+
+                <div>
+                  <label for="labPurpose">Purpose of Visit</label>
+                  <textarea id="labPurpose" name="labPurpose" placeholder="Describe what you want to study or practice in the laboratory" required=""></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Register for Lab Access</button>
+                <div class="notice" id="labNotice"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="contact-box">
+            <h3>Contact Iyunga Technical Secondary School</h3>
+            <p>We are ready to support your academic journey and help you make the right decision for your future.</p>
+
+            <div class="contact-grid">
+              <div class="contact-item">
+                <strong>Address</strong>
+                Iyunga Technical Secondary School<br>
+                P.O. Box 123, Iyunga<br>
+                Tanzania
+              </div>
+              <div class="contact-item">
+                <strong>Phone</strong>
+                +255 000 000 000<br>
+                +255 111 222 333
+              </div>
+              <div class="contact-item">
+                <strong>Email</strong>
+                info@iyungatechnicalschool.ac.tz<br>
+                admissions@iyungatechnicalschool.ac.tz
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div>© 2026 Iyunga Technical Secondary School. All rights reserved.</div>
+        <div>Excellence • Discipline • Innovation</div>
+      </div>
+    </footer>
+
+    <script>
+      const labForm = document.getElementById('labForm');
+      const libraryForm = document.getElementById('libraryForm');
+      const joinForm = document.getElementById('joinForm');
+
+      function showNotice(id, message, type) {
+        const notice = document.getElementById(id);
+        notice.textContent = message;
+        notice.className = `notice ${type}`;
+      }
+
+      labForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const name = document.getElementById('labName').value.trim();
+        if (!name) {
+          showNotice('labNotice', 'Please provide your full name before continuing.', 'error');
+          return;
+        }
+        showNotice('labNotice', `Thank you, ${name}! Your laboratory registration has been successfully submitted.`, 'success');
+        labForm.reset();
+      });
+
+      libraryForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const name = document.getElementById('libName').value.trim();
+        if (!name) {
+          showNotice('libraryNotice', 'Please enter the student name to continue.', 'error');
+          return;
+        }
+        showNotice('libraryNotice', `Library access for ${name} has been requested successfully.`, 'success');
+        libraryForm.reset();
+      });
+
+      joinForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+        const name = document.getElementById('joinName').value.trim();
+        if (!name) {
+          showNotice('joinNotice', 'Please provide the applicant name before submitting.', 'error');
+          return;
+        }
+        showNotice('joinNotice', `Application received for ${name}. Our admissions team will contact you soon.`, 'success');
+        joinForm.reset();
+      });
+    </script>
+  
+
+</body></html>
